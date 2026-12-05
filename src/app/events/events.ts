@@ -23,17 +23,11 @@ export class Events {
      location: `Undisclosed`,
      time: this.formatDate(this.getSaturdayOfCurrentMonth(2)).concat(' 4:00PM')
    },{
-     img: 'family_day.jpeg',
-    title: 'Family Day Holy Communion Service',
+     img: 'xmas.png',
+    title: 'Christmas Carol & Holy Communion Service',
     location: `St. Michael's Community Hall, Craughwell, Galway`,
-     time: this.formatDate(this.getSaturdayOfCurrentMonth(4)).concat(' 11:00AM')
-  },
-     {
-       img: 'world_sunday_school.jpeg',
-       title: 'World Sunday School Day',
-       location: `Riverstick Community Center, Boulaing, Riverstick, Co.Cork`,
-       time: '31/10/2026 8:30AM-3:30PM'
-     }
+     time: this.formatDate(this.getSaturdayOfCurrentMonth(4)).concat(' 2:00PM')
+  }
      ]
 
   getSaturdayOfCurrentMonth(numberSat: number): Date {
